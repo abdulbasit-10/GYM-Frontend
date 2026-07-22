@@ -20,7 +20,18 @@ import user from "../assets/user.svg"
 
 
 export default function Dashboard() {
-  const [stats, setStats] = useState(null);
+  const [stats, setStats] = useState({
+    members: { total: 0, active: 0 },
+    attendance: { today: 0, monthly: 0 },
+    revenue: { monthly: 0 },
+    pending: { total: 0 },
+    alerts: { expiringMemberships: 0 },
+    trainers: { total: 0, active: 0 },
+    planDistribution: [],
+    recentMembers: [],
+    recentPayments: [],
+    growthTrend: []
+  });
   const [loading, setLoading] = useState(true);
   const [showAllPayments, setShowAllPayments] = useState(false);
   const [allPayments, setAllPayments] = useState([]);
@@ -78,7 +89,6 @@ export default function Dashboard() {
   };
 
   if (loading) return <LoadingSpinner />;
-  if (!stats) return <div>No data available</div>;
 
   return (
     <div className="space-y-6">
@@ -88,23 +98,29 @@ export default function Dashboard() {
       </div>
 
       {/* Stats Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 ">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
 
         <StatCard
           title="Total Members"
-          value={stats.members.total}
+          value={stats.members?.total ?? 0}
           icon={() => <img src={user} alt="User Icon" className="w-6 h-6" />}
           color="primary"
         />
         <StatCard
           title="Active Members"
-          value={stats.members.active}
+          value={stats.members?.active ?? 0}
           icon={UserCheck}
           color="green"
         />
         <StatCard
+          title="Total Trainers"
+          value={stats.trainers?.total ?? 0}
+          icon={User}
+          color="purple"
+        />
+        <StatCard
           title="Today's Attendance"
-          value={stats.attendance.today}
+          value={stats.attendance?.today ?? 0}
           icon={() => <img src={Icon} alt="User Icon" className="w-6 h-6" />}
           color="blue"
         />

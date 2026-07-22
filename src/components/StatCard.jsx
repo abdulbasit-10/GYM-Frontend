@@ -9,14 +9,14 @@ export default function StatCard({ title, value, icon: Icon, color = 'primary', 
   };
 
   return (
-    <div className="card hover:shadow-md transition-shadow w-56 bg-blue-50">
-      <div className="flex  flex-col w-32 h-32 gap-4 ">
-         {Icon && (
-          <div className={`p-3 rounded-lg  w-12 h-12 ${colorClasses[color]} `}>
+    <div className="card hover:shadow-md transition-shadow w-full bg-blue-50 p-4">
+      <div className="flex flex-col h-full gap-3">
+        {Icon && (
+          <div className={`p-3 rounded-lg w-12 h-12 ${colorClasses[color]}`}>
             <Icon className="w-6 h-6" />
           </div>
         )}
-        <div className="flex-1 ">
+        <div className="flex-1">
           <p className="text-sm font-medium text-gray-600">{title}</p>
           <p className="text-2xl font-bold text-gray-900 mt-2">{value}</p>
           {trend && (
@@ -26,7 +26,6 @@ export default function StatCard({ title, value, icon: Icon, color = 'primary', 
             </p>
           )}
         </div>
-       
       </div>
     </div>
   );

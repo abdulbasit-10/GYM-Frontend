@@ -209,69 +209,68 @@ export default function Attendance() {
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
 
       {/* Currently In Gym */}
-      <div className="card border border-l-4 border-l-[#D339F6] border-[#D339F6] ">
-        <div >
-          <div className="flex items-center justify-between w-28">
-            <p className="text-2xl font-semibold text-blue-900 mt-1 ">{stats.currentlyIn}</p>
-            <img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+      <div className="card border border-l-4 border-l-[#D339F6] border-[#D339F6] p-4">
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.currentlyIn}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          <p className="text-sm text-gray-500 font-normal mt-2">Currently in gym</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Currently in gym</p>
         </div>
       </div>
 
       {/* Today's Attendance */}
       <div className="card border border-l-4 border-l-[#00A63E] border-[#00A63E] p-4">
-        <div className="flex flex-col items-center justify-between">
-          <div className="flex items-center justify-between w-28">
-            <p className="text-2xl font-semibold text-blue-900 mt-1 ">{stats.total}</p>
-            <img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.total}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          <p className="text-sm text-gray-500 font-normal mt-2">Today's Attendance</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Today's Attendance</p>
         </div>
       </div>
 
       {/* Checked Out */}
       <div className="card border border-l-4 border-l-[#155DFC] border-[#155DFC] p-4">
-        <div className="flex flex-col items-center justify-between">
-          <div className='flex items-center justify-between w-28'>
-          <p className="text-2xl font-semibold text-blue-900 mt-1">{stats.checkedOut}</p>
-          <img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.checkedOut}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          <p className="text-sm text-gray-500 font-normal mt-2">Checked Out</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Checked Out</p>
         </div>
       </div>
 
       {/* Peak Hour */}
-      <div className="card border border-l-4 border-l-[#0096DC] border-[#0096DC] p-4 ">
-        <div className="flex flex-col items-center justify-between">
-          <div className='flex items-center justify-between w-28'>
-          <p className="text-xl font-semibold text-blue-900 mt-1">{stats.peakHour}</p>
-<img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+      <div className="card border border-l-4 border-l-[#0096DC] border-[#0096DC] p-4">
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.peakHour}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          <p className="text-sm text-gray-500 font-normal mt-2">Peak Hour</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Peak Hour</p>
         </div>
       </div>
 
       {/* Avg Session Duration */}
       <div className="card border border-l-4 border-l-[#FF4444] border-[#FF4444] p-4">
-        <div className="flex flex-col items-center justify-between">
-          <div className='flex items-center justify-between w-28'>
-            <p className="text-xl font-semibold text-blue-900 mt-1"> {stats.avgDuration}</p>
-          <img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.avgDuration}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          <p className="text-sm text-gray-500 font-normal mt-2">Avg Session Duration</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Avg Session Duration</p>
         </div>
       </div>
 
       {/* Attendance Trend (placeholder) */}
       <div className="card border border-l-4 border-l-[#F4AF00] border-[#F4AF00] p-4">
-        <div className="flex flex-col items-center justify-between">
-          <div className='flex items-center justify-between w-28'>
-            <p className="text-xl font-semibold text-blue-900 mt-1">{stats.avgDuration}</p>
-          <img src={user} alt="User Icon" className="w-6 h-6 bg-gray-100 p-1 rounded-sm" />
+        <div className="flex flex-col justify-between h-full">
+          <div className="flex items-center justify-between w-full gap-3">
+            <p className="text-2xl font-semibold text-blue-900">{stats.avgDuration}</p>
+            <img src={user} alt="User Icon" className="w-8 h-8 bg-gray-100 p-1 rounded-sm" />
           </div>
-          {/* <p className="text-3xl font-bold text-yellow-900 mt-1">_</p> */}
-          <p className="text-sm text-gray-500 font-normal mt-2">Attendance Trend</p>
+          <p className="text-sm text-gray-500 font-normal mt-3">Attendance Trend</p>
         </div>
       </div>
 
