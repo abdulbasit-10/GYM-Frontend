@@ -7,6 +7,8 @@ import { useAuthStore } from '../store/authStore';
 import {Link} from 'react-router-dom';
 import bgImage from '../assets/bgImage.png';
 
+
+
 export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
