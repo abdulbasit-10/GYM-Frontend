@@ -12,6 +12,7 @@ import Trainers from './pages/Trainers';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
 
+
 function App() {
   const { user } = useAuthStore();
 
